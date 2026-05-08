@@ -1,5 +1,5 @@
 {
-  "name": "Techhub",
+  "name": "techhub",
   "private": true,
   "scripts": {
     "build": "turbo run build",
@@ -9,7 +9,7 @@
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
-    "prettier": "^3.8.3",
+    "prettier": "^3.7.4",
     "turbo": "^2.9.10",
     "typescript": "5.9.2"
   },
